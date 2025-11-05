@@ -1,0 +1,76 @@
+body {
+    background-color: #222222;
+    color: #EBEBEB;
+    font-family: Verdana, Arial, sans-serif;
+    font-size: 12px;
+    margin: 0;
+    padding: 0;
+}
+
+#contenedor-principal {
+    width: 960px; 
+    margin: 20px auto; 
+    background-color: #333333;
+    border: 1px solid #5E665B;
+}
+
+#header {
+    background-color: #171A21;
+    padding: 10px;
+    border-bottom: 2px solid #5E665B;
+    text-align: center;
+}
+
+#contenido {
+    padding: 15px;
+    overflow: hidden; 
+}
+
+.seccion-titulo {
+    background-color: #5E665B;
+    color: white;
+    padding: 5px 10px;
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.caja-juego {
+    background-color: #202d3a;
+    border: 1px solid #444;
+    width: 200px;
+    padding: 10px;
+    margin: 10px;
+    float: left; 
+    text-align: center;
+    height: 250px;
+}
+
+.caja-juego img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.caja-juego .titulo {
+    font-weight: bold;
+    font-size: 14px;
+    margin-top: 10px;
+    height: 30px;
+}
+
+.caja-juego .precios {
+    margin-top: 15px;
+}
+
+.caja-juego .precio-final {
+    color: #BEEE11; 
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.precio-original {
+    text-decoration: line-through;
+    color: #888;
+    margin-right: 10px;
+}
